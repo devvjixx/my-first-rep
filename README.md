@@ -110,3 +110,7 @@ GitHub: [@devvjixx](https://github.com/devvjixx)
 ---
 
 *This project is actively developed as part of an ongoing exploration of Python programming and software engineering.*
+## Git Practice
+
+This section was added on a separate feature branch
+to practise Git branching, commits, and pull requests.
